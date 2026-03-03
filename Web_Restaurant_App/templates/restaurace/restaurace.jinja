@@ -1,0 +1,46 @@
+{% extends "__main.jinja" %}
+{% block content %}
+
+    <section>
+
+        <h1>{{ restaurant_name }}</h1>
+        <aside class="filter_panel">
+                <h2>Filter:</h2>
+                <form method="GET">
+                    <label for="Filtering">Jméno:</label>
+                    <input type="text" id="filter" name="filter" required, placeholder="...">
+                    <button type="submit">Odeslat</button>
+                    {% if id_userType == 3 or id_userType == 1 %}
+                       <a href="{{ url_for('restaurant.new_food') }}">Přidat Jídlo</a>
+                    {% endif %}
+                </form>
+                {% if name %}
+                    <div class="dropdown">
+                        <button class="name">{{ name }}</button>
+                        <div class="dropdown-content">
+                            <a href="{{ url_for('settings.passwordChange')}}">Password Change</a>
+                            <a href="{{ url_for('customer.view_Basket')}}">Basket</a>
+                        </div>
+                    </div>
+                {% endif %}
+            </aside>
+        <ul class="Main-menu">
+            {% for m in menus %}
+                <li class="food-element">
+                    <H3>{{ m.name }}</H3>
+                    <img class="food-images" src ="{{ m.image }}" alt="">
+                    <H3>{{ m.prize }} Kč</H3>
+
+                    {% if id_userType == 2 %}
+                    <form method="POST">
+                        <input type="hidden" name="id_menu" value="{{ m.id_menu }}">
+                        <input type="hidden" name="id_restaurant" value="{{ id_restaurant }}">
+                        <input type="hidden" name="menu_prize" value="{{ m.prize }}">
+                        <input type="submit" value="Pridat" >
+                    </form>
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+    </section>
+{% endblock %}

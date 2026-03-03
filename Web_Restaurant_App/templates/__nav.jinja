@@ -1,0 +1,41 @@
+{% block navigation %}
+<nav>
+    <ul>
+        <li id="logo">
+            <a href="{{url_for('homepage.view_restaurant_page')}}">
+                <img src="{{url_for("static", filename="images/logo.png")}}" alt="logo" class="logo_img">
+            </a>
+        </li>
+        <li id="log_out">
+            <button id="log_out_button">
+                {%  if id_userType == 1 %}
+                     <a href="{{ url_for('restaurant.new_restaurant') }}">Nová restaurace</a>
+                     <a href = "{{ url_for('registration.view_registration_restaurater') }}">Restauratér</a>
+                     <a href="{{url_for('registration.view_registration_delivery')}}">Poslicek</a>
+                     <a href="{{ url_for('admin.view_delete_user') }}">Odstraneni uzivatele</a>
+                     <a href="{{ url_for('deliveryman.delivery') }}">Objednávky</a>
+                     <a href="{{ url_for('admin.statistika') }}">Statistika projektu</a>
+                {% endif %}
+
+                {% if id_userType == 4%}
+                    <a href = "{{ url_for('deliveryman.my_orders_delivery') }}">Moje objednavky</a>
+                    <a href = "{{ url_for('deliveryman.delivery') }}">Objednávky</a>
+                {% else %}
+                {% if not session['authenticated'] or (id_userType == 1) %}
+                <a href="{{url_for('registration.view_registration')}}">Registrace</a>
+                {% endif %}
+            {% endif %}
+                {% if session['authenticated'] %}
+                      <a href="{{url_for('settings.view_address')}}">Nová adresa</a>
+                <button id="log_out_button"><a href="{{url_for('auth.view_logOut')}}">Logout {{session['login']}}</a> </button>
+
+                {% else %}
+                 <button><a href="{{url_for('auth.view_login')}}">Log in</a></button>
+                {% endif %}
+            </button>
+
+        </li>
+
+    </ul>
+</nav>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "__main.jinja" %}
+{% block content %}
+    <main class="passwChange">
+        <header>
+            <h1>Změna hesla</h1>
+        </header>
+        <form method="POST">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Staré heslo:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="password_new">Nové heslo:</label>
+            <input type="password" id="password_new" name="password_new" required>
+
+            <button type="submit">Odeslat</button>
+        </form>
+    </main>
+{% endblock %}

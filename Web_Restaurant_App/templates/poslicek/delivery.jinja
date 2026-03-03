@@ -1,0 +1,54 @@
+{% extends "__main.jinja" %}
+{% block content %}
+    {% if id_userType == 2 or id_userType == 3 %}
+        <h1>Tato stránka není pro tebe vrat se prosím na svoji stránku.</h1>
+    {% else %}
+    {% if deliveries %}
+    <h1>Objednávky k doručení</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Jméno zákazníka</th>
+                <th>Město (Zákazník)</th>
+                <th>Ulice (Zákazník)</th>
+                <th>Číslo popisné (Zákazník)</th>
+                <th>Město (Restaurace)</th>
+                <th>Ulice (Restaurace)</th>
+                <th>Číslo popisné (Restaurace)</th>
+                <th>Celková cena</th>
+                <th>Akce</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for delivery in deliveries %}
+                <tr>
+                    <td>{{ delivery.customer_name }}</td>
+                    <td>{{ delivery.customer_town }}</td>
+                    <td>{{ delivery.customer_street }}</td>
+                    <td>{{ delivery.customer_building_number }}</td>
+                    <td>{{ delivery.restaurant_town }}</td>
+                    <td>{{ delivery.restaurant_street }}</td>
+                    <td>{{ delivery.restaurant_building_number }}</td>
+                    <td>{{ delivery.total_prize }}</td>
+                    <td>
+                        {% if id_userType == 4 %}
+                        <form action="/take_order" method="post">
+                            <input type="hidden" name="id_time" value="{{ delivery.id_time }}">
+                            <button type="submit">Vzít objednávku</button>
+                        </form>
+                        {% else %}
+                            <form action="/delete_order" method="post">
+                               <input type="hidden" name="id_time" value="{{ delivery.id_time }}">
+                                <button>SMAZAT</button>
+                            </form>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+     <h1>Všechny objednávky jsou již přebrané.</h1>
+    {% endif %}
+    {% endif %}
+{% endblock %}

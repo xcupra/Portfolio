@@ -1,0 +1,294 @@
+html {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: white;
+    font-family: "Times New Roman";
+}
+
+body {
+
+    margin-left: auto;
+    margin-right: auto;
+    background: linear-gradient(to bottom, #B98D72, #AE4951, #57233A) no-repeat;
+    text-align: center;
+    font-size: 16px;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.registration,
+.passwChange,
+.login{
+    background-color: #57233A;
+    min-height: 30vh;
+    max-height: 100vh;
+    width: 60vh;
+    margin: auto;
+    margin-top: 4em;
+    margin-bottom: 10em;
+    padding: 2em;
+    border-radius: 2em;
+    color: white;
+    box-shadow: 0 1.5em 3em rgba(0, 0, 0, 0.7);
+}
+
+nav {
+    position: relative;
+    height: 5em;
+    background: #232941;
+    box-shadow: 0 1.5em 3em rgba(0, 0, 0, 0.5);
+}
+
+nav a {
+    margin-right: 15px; /* Přidá mírný odstup mezi odkazy */
+}
+
+ul {
+    margin: 0;
+}
+
+li {
+    list-style: none;
+}
+
+#log_out {
+    position: absolute;
+    top: 1.2em;
+    right: 5em;
+}
+
+#logo {
+    position: absolute;
+    top: 0.2em;
+    left: 5em;
+}
+
+#log_out_button {
+    font-size: 1.1em;
+    background: white;
+    font-family: "American Typewriter";
+    border-radius: 0.1em;
+    box-shadow: none;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    bottom: 0;
+    padding: 10px;
+    background-color: #232941;
+    height: 20vh;
+}
+.spolu{
+    padding:2rem;
+    color:#232941;
+}
+.left-footer a {
+    text-decoration: none;
+    color: #333;
+}
+
+.right-footer button {
+    padding: 8px;
+}
+
+.logo_img {
+    width: 15em;
+    position: absolute;
+    top: -2em;
+}
+.Main-menu,
+.list_of_restaurants {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding:0;
+}
+.Main-menu li,
+.list_of_restaurants a {
+    width: 40%;
+    text-decoration: none;
+    padding: 2em;
+}
+.food-images{
+    width: 70%;
+    height: 70%;
+}
+.food-element
+{
+    background-color: #EADDCA;
+    margin:3em auto 5em;
+
+}
+.basket{
+    display: flex;
+    flex-direction: column;
+    justify-items: left;
+    text-align: left;
+}
+.food-in-basket{
+    margin: 3em;
+    background-color:#EADDCA;
+    border: #232941 solid 15px;
+}
+.price-in-basket{
+    color:#232941;
+    position: relative;
+    top:-4em;
+    left:30em;
+}
+.food-image-basket{
+    width: 40vh;
+    height: 25vh;
+    padding: 0;
+    margin: 0;
+
+}
+.restaurant_element {
+    width: 100%;
+    height: 80%;
+
+}
+
+.restaurant_element img {
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 2em 2em rgba(0, 0, 0, 0.5);
+    border-radius: 1.5em;
+}
+
+.restaurant_element h1 {
+    color: white;
+}
+
+.section_set {
+    margin-top: 6em;
+
+}
+
+.filter_panel {
+    position: relative;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    border: white solid;
+    border-radius: 1.5em;
+    margin: 0 2em 0 2em;
+    margin-bottom: 2em;
+}
+
+.filter_panel form,
+p{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 1em;
+    left: 8em;
+}
+
+.filter_panel form input,
+label {
+    padding-right: 0.5em;
+    margin: 0;
+}
+
+.filter_panel h2,
+form {
+    margin-left: 2em;
+}
+
+.filter_panel form button {
+    margin-left: 8em;
+    padding: 0.7em 2em 0.7em 2em;
+    border-radius: 0.4em;
+    background-color: dodgerblue;
+}
+.name{
+    padding:1em;
+    top:0.5em;
+    left: 60em;
+    box-shadow: 0 1em 3em #232941;
+    color:black;
+    margin: 0;
+}
+.name {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+
+.dropdown {
+  position: absolute;
+  display: inline-block;
+    top:0.6em;
+    right: 2.5em;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #ddd;}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {display: block;}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .dropbtn {background-color: #3e8e41;}
+
+/* Responsive adjustments */
+@media only screen and (max-width: 768px) {
+    .registration,
+    .passwChange {
+        width: 80vw;
+        margin-top: 2em;
+        margin-bottom: 5em;
+    }
+
+    #log_out {
+        top: 0.5em;
+        right: 2em;
+    }
+
+    #logo {
+        top: 0.1em;
+        left: 2em;
+    }
+
+    .footer {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .list_of_restaurants a {
+        width: 90%;
+    }
+
+    .filter_panel form {
+        left: 1em;
+    }
+
+
+}

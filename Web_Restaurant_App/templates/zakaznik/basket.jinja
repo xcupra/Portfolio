@@ -1,0 +1,37 @@
+{% extends "__main.jinja" %}
+{% block content %}
+    <main>
+        <section class="section_set">
+            <ul class="basket">
+                {% if menu %}
+                    {% for food in menu %}
+                        {% if food.ordered != 1 %}
+                            <li class="food-in-basket">
+                                <img class="food-image-basket" src="{{ food.image }}" alt="">
+                                <span class="price-in-basket">{{ food.prize }} Kč</span>
+                                <form method="POST">
+                                    <input type="hidden" name="id_menu" value="{{ food.id_order }}">
+                                    <input type="submit" value="Odobrat">
+                                </form>
+                            </li>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+                {% if spolu and spolu.sucet is defined %}
+                    <li class="food-in-basket spolu"> Spolu: {{ spolu.sucet }}
+                        {% if user.id_address == None %}
+                            <a href="{{ url_for('settings.view_address') }}">Vyplnit adresu</a>
+                        {% else %}
+                            <form method="POST">
+                                <input type="hidden" name="ordered" value="{{ 1 }}">
+                                <input type="submit" value="Objednat">
+                            </form>
+                        {% endif %}
+                    </li>
+                {% else %}
+                    <li class="food-in-basket spolu"> Nemáte žádné položky v košíku. </li>
+                {% endif %}
+            </ul>
+        </section>
+    </main>
+{% endblock %}

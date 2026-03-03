@@ -1,0 +1,53 @@
+{% extends "__main.jinja" %}
+{% block content %}
+       {% if id_userType == 3 or id_userType == 4%}
+    <h1>Toto není stránka pro tebe vrať se na svoji stránku</h1>
+    {% else %}
+    <main>
+        <section class="section_set">
+            <aside class="filter_panel">
+                <h2>Filter:</h2>
+                <form method="GET">
+                    <label for="Filtering">Jméno:</label>
+                    <input type="text" id="filter" name="filter" required, placeholder="...">
+                    <button type="submit">Odeslat</button>
+                </form>
+                {% if name %}
+                    <div class="dropdown">
+                        <button class="name">{{ name }}</button>
+                        <div class="dropdown-content">
+                            <a href="{{ url_for('settings.passwordChange')}}">Password Change</a>
+                            <a href="{{ url_for('customer.view_Basket')}}">Basket</a>
+                            <a href="#">Link 3</a>
+                        </div>
+                    </div>
+                {% endif %}
+            </aside>
+                  <div class="list_of_restaurants">
+
+    {% for restaurant in restaurants %}
+        <a href="{{url_for('restaurant.view_restaurace_page', restaurant_id_restaurant=restaurant.id_restaurant, restaurant_name=restaurant.name_of_restaurant)}}">
+            <div class="restaurant_element">
+                {% if restaurant.image %}
+                    <img src="{{ restaurant.image }}" alt="{{ restaurant.name_of_restaurant }}">
+                {% else %}
+                    <p>Obrazek není k dispozici</p>
+                {% endif %}
+                <h1>{{ restaurant.name_of_restaurant }}</h1>
+                {% if id_userType == 1 %}
+                <form method="POST" action="{{ url_for('admin.smazat_restauraci', restaurant_id=restaurant.id_restaurant) }}">
+                    <button class="smazatButton" type="submit">SMAZAT</button>
+                </form>
+                {% endif %}
+            </div>
+        </a>
+    {% endfor %}
+
+
+
+            </div>
+        </section>
+
+    </main>
+    {% endif %}
+{% endblock %}

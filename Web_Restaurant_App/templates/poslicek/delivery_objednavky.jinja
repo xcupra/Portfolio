@@ -1,0 +1,45 @@
+{% extends "__main.jinja" %}
+{% block content %}
+    {% if deliveries %}
+    <h1>Moje objednávky</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Jméno zákazníka</th>
+                <th>Město (Zákazník)</th>
+                <th>Ulice (Zákazník)</th>
+                <th>Číslo popisné (Zákazník)</th>
+                <th>Město (Restaurace)</th>
+                <th>Ulice (Restaurace)</th>
+                <th>Číslo popisné (Restaurace)</th>
+                <th>Celková cena</th>
+                <th>Akce</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for delivery in deliveries %}
+                <tr>
+                    <td>{{ delivery.customer_name }}</td>
+                    <td>{{ delivery.customer_town }}</td>
+                    <td>{{ delivery.customer_street }}</td>
+                    <td>{{ delivery.customer_building_number }}</td>
+                    <td>{{ delivery.restaurant_town }}</td>
+                    <td>{{ delivery.restaurant_street }}</td>
+                    <td>{{ delivery.restaurant_building_number }}</td>
+                    <td>{{ delivery.total_prize }}</td>
+                    <td>
+                          <form method="POST" action="{{ url_for('deliveryman.my_orders_delivery') }}">
+                              <input type="hidden" name="delivered" value="{{ 1 }}">
+                              <input type="hidden" name="id_time" value="{{ delivery.id_time }}">
+                              <input type="submit" value="Hotovo">
+                          </form>
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+        <h1>Nemáte žádné objednávky</h1>
+    {% endif %}
+
+{% endblock %}

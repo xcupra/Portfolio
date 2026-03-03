@@ -1,0 +1,21 @@
+{% extends "__main.jinja" %}
+
+{% block content %}
+    {% if id_userType == 1 %}
+        <h1>Vítejte na stránce pro administrátory</h1>
+
+        {% set service_fee_percentage = 30 %}
+        {% set total_earnings = total_sales * (service_fee_percentage / 100) %}
+
+        <h2>Statistiky:</h2>
+        <ul>
+            <li>Stránka si bere {{ service_fee_percentage }}% za službu.</li>
+            <li>Počet restaurací: {{ total_restaurants }}</li>
+            <li>Počet dokončených objednávek: {{ total_completed_orders }}</li>
+            <li>Celkové výdělky stránky: {{ total_earnings }} Kč</li>
+        </ul>
+
+    {% else %}
+        <h1>Tato stránka není pro tebe, prosím vrať se zpět.</h1>
+    {% endif %}
+{% endblock %}

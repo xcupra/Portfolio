@@ -1,0 +1,38 @@
+{% extends "__main.jinja" %}
+{% block content %}
+      {% if id_userType !=1 %}
+        <main>
+            <header>
+                <h1>Tato stránka je dostupná pouze pro uživatele Admin.</h1>
+            </header>
+        </main>
+    {% else %}
+
+    <main class="registration">
+        <header>
+            <h1>Odstranění uživatele</h1>
+        </header>
+            <form method="POST">
+                <label for="firstName">Jméno:</label>
+                <input type="text" id="firstName" name="firstName" minlength="2" maxlength="30" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" minlength="4" required>
+
+                <label for="phone">Telefon:</label>
+                <input type="tel" id="phone" name="phone" maxlength="15" required>
+
+                <button type="submit">Odeslat</button>
+            </form>
+            {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                  <ul class="flashes">
+                    {% for message in messages %}
+                      <li>{{ message }}</li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
+            {% endwith %}
+    </main>
+    {% endif %}
+{% endblock %}

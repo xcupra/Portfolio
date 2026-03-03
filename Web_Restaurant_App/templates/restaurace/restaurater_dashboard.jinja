@@ -1,0 +1,49 @@
+{% extends "__main.jinja" %}
+{% block content %}
+    {% if id_userType == 3 or id_userType == 1%}
+    <main>
+
+        <aside class="filter_panel">
+                <h1><a href="{{ url_for('new_food') }}">Přidat Jídlo</a></h1>
+                <form method="GET">
+                </form>
+                {% if name %}
+                    <div class="dropdown">
+                        <button class="name">{{ name }}</button>
+                        <div class="dropdown-content">
+                            <a href="{{ url_for('settings.view_address')}}">Password Change</a>
+                        </div>
+                    </div>
+                {% endif %}
+            </aside>
+        <section class="section_set">
+           <h1>{{ restaurant_name }}</h1>
+            <div class="restaurant_details">
+            </div>
+            <ul class="Main-menu">
+                {% if menus %}
+                    {% for menu_item in menus %}
+                        <li class="food-element">
+                            <H3>{{ menu_item.name }}</H3>
+                             <img class="food-images" src ="{{ menu_item.image }}" alt="">
+                            <H3>{{ menu_item.prize }} Kč</H3>
+                               <form method="POST" action="{{ url_for('delete_menu_item', menu_item_id=menu_item.id_menu, restaurant_id=menu_item.restaurant_id_restaurant) }}">
+
+
+
+                                   <input type="hidden" name="_method" value="DELETE">
+                                   <input type="submit" value="Smazat">
+                                </form>
+
+                        </li>
+                    {% endfor %}
+                {% else %}
+                    <p>Menu není k dispozici/nebo nemáte nic ještě přiřazené</p>
+                {% endif %}
+            </ul>
+        </section>
+    </main>
+    {% else %}
+    <h1>TATO STRANKA NENI PRO VAS</h1>
+    {% endif %}
+{% endblock %}

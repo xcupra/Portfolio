@@ -1,0 +1,1097 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		543849A72D4557F20031675B /* Custom3DAnnotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543849A62D4557F20031675B /* Custom3DAnnotation.swift */; };
+		543BA7B72CF5F8E000FA4520 /* TreasureHuntApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543BA7B62CF5F8E000FA4520 /* TreasureHuntApp.swift */; };
+		543BA7B92CF5F8E000FA4520 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543BA7B82CF5F8E000FA4520 /* ContentView.swift */; };
+		543BA7BB2CF5F8E100FA4520 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 543BA7BA2CF5F8E100FA4520 /* Assets.xcassets */; };
+		543BA7BE2CF5F8E100FA4520 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 543BA7BD2CF5F8E100FA4520 /* Preview Assets.xcassets */; };
+		543BA7C42CF5F8E100FA4520 /* TreasureHunt Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 543BA7C32CF5F8E100FA4520 /* TreasureHunt Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		543BA7C92CF5F8E100FA4520 /* TreasureHuntApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543BA7C82CF5F8E100FA4520 /* TreasureHuntApp.swift */; };
+		543BA7CB2CF5F8E100FA4520 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 543BA7CA2CF5F8E100FA4520 /* ContentView.swift */; };
+		543BA7CD2CF5F8E200FA4520 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 543BA7CC2CF5F8E200FA4520 /* Assets.xcassets */; };
+		543BA7D02CF5F8E200FA4520 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 543BA7CF2CF5F8E200FA4520 /* Preview Assets.xcassets */; };
+		5458033A2D49447700694050 /* ARModelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545803392D49447700694050 /* ARModelView.swift */; };
+		546945C92D457897003B67F0 /* Treasure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546945C82D457897003B67F0 /* Treasure.swift */; };
+		546945CB2D4578C9003B67F0 /* AdminPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546945CA2D4578C9003B67F0 /* AdminPanelView.swift */; };
+		546945CD2D4578DE003B67F0 /* LocationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546945CC2D4578DE003B67F0 /* LocationPickerView.swift */; };
+		5489B5822D440DC9008E5F21 /* MapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5489B5812D440DC9008E5F21 /* MapViewModel.swift */; };
+		5489B5842D440E56008E5F21 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5489B5832D440E56008E5F21 /* MapView.swift */; };
+		5489B5862D44200B008E5F21 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5489B5852D44200B008E5F21 /* AuthViewModel.swift */; };
+		5489B5892D442934008E5F21 /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5489B5882D442934008E5F21 /* FirebaseManager.swift */; };
+		548A85412D467656000C5680 /* TreasureAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 548A85402D467656000C5680 /* TreasureAnnotationView.swift */; };
+		916F00002D4804D8008B18F0 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 916FFFFF2D4804C6008B18F0 /* StatisticsView.swift */; };
+		916FFFFE2D4804AC008B18F0 /* StatisticViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 916FFFFD2D48049E008B18F0 /* StatisticViewModel.swift */; };
+		917051432D4A3B1800DA4087 /* UserWatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917051422D4A3B1800DA4087 /* UserWatchViewModel.swift */; };
+		917051452D4A3B3700DA4087 /* RewardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917051442D4A3B3700DA4087 /* RewardsView.swift */; };
+		917051472D4A3B5000DA4087 /* ItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917051462D4A3B5000DA4087 /* ItemsView.swift */; };
+		917051492D4A3B5E00DA4087 /* WatchMainScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917051482D4A3B5E00DA4087 /* WatchMainScreen.swift */; };
+		9170514C2D4A3B9000DA4087 /* PhoneConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9170514B2D4A3B9000DA4087 /* PhoneConnector.swift */; };
+		9170514F2D4A3BB200DA4087 /* CoreDataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9170514E2D4A3BB200DA4087 /* CoreDataController.swift */; };
+		917051522D4A3BC900DA4087 /* UserDatabase.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 917051502D4A3BC900DA4087 /* UserDatabase.xcdatamodeld */; };
+		917051562D4A3D9700DA4087 /* WatchConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917051552D4A3D9700DA4087 /* WatchConnector.swift */; };
+		917051572D4A3DC800DA4087 /* Treasure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546945C82D457897003B67F0 /* Treasure.swift */; };
+		917051582D4A3DCA00DA4087 /* Reward.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D65D2D46A99200918FB6 /* Reward.swift */; };
+		917051592D4A3DCD00DA4087 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2397FA52D455E6E0038EF48 /* User.swift */; };
+		9170515A2D4A3E2300DA4087 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FB82D42AFF900CB0635 /* Colors.swift */; };
+		917751DE2D456D0A00D6E376 /* TreasuresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917751DD2D456D0A00D6E376 /* TreasuresView.swift */; };
+		917751E02D456D2B00D6E376 /* TreasureDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917751DF2D456D2B00D6E376 /* TreasureDetailView.swift */; };
+		917751E52D457C8200D6E376 /* TreasuresViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917751E42D457C8200D6E376 /* TreasuresViewModel.swift */; };
+		91D692452D43F0E70081CE22 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D692442D43F0E70081CE22 /* HomeViewModel.swift */; };
+		91D692492D4428730081CE22 /* TaskViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D692482D4428730081CE22 /* TaskViewModel.swift */; };
+		91E2D65E2D46A99200918FB6 /* Reward.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D65D2D46A99200918FB6 /* Reward.swift */; };
+		91E2D6602D46A9A800918FB6 /* RewardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D65F2D46A9A800918FB6 /* RewardView.swift */; };
+		91E2D6622D46A9B500918FB6 /* RewardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D6612D46A9B500918FB6 /* RewardDetailView.swift */; };
+		91E2D6642D46AA0F00918FB6 /* RewardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D6632D46AA0F00918FB6 /* RewardViewModel.swift */; };
+		91E2D66C2D46BDBB00918FB6 /* MessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E2D66B2D46BDBB00918FB6 /* MessageView.swift */; };
+		91EA07E22D47D66000033A37 /* UsersList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91EA07E12D47D66000033A37 /* UsersList.swift */; };
+		C209ED412D46962100EE13AC /* (null) in Resources */ = {isa = PBXBuildFile; };
+		C209ED432D46962F00EE13AC /* (null) in Resources */ = {isa = PBXBuildFile; };
+		C209ED452D46963700EE13AC /* (null) in Resources */ = {isa = PBXBuildFile; };
+		C209ED472D46963F00EE13AC /* (null) in Resources */ = {isa = PBXBuildFile; };
+		C209ED492D46964800EE13AC /* (null) in Resources */ = {isa = PBXBuildFile; };
+		C209ED4B2D46969700EE13AC /* (null) in Sources */ = {isa = PBXBuildFile; };
+		C209ED4D2D4696EC00EE13AC /* (null) in Sources */ = {isa = PBXBuildFile; };
+		C209ED4F2D46972C00EE13AC /* (null) in Sources */ = {isa = PBXBuildFile; };
+		C209ED522D469D2800EE13AC /* (null) in Sources */ = {isa = PBXBuildFile; };
+		C20E2F372CF6078D00A1AF3E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = C20E2F362CF6078D00A1AF3E /* GoogleService-Info.plist */; };
+		C20E2F6A2CF608FD00A1AF3E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = C20E2F362CF6078D00A1AF3E /* GoogleService-Info.plist */; };
+		C20E2F702CF6099100A1AF3E /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20E2F6F2CF6099100A1AF3E /* LoginView.swift */; };
+		C20E2F722CF609A700A1AF3E /* IntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20E2F712CF609A700A1AF3E /* IntroView.swift */; };
+		C20E2F742CF609CC00A1AF3E /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20E2F732CF609CC00A1AF3E /* RegisterView.swift */; };
+		C20E2F762CF60F3000A1AF3E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20E2F752CF60F3000A1AF3E /* HomeView.swift */; };
+		C2397FA42D455E600038EF48 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2397FA32D455E600038EF48 /* Task.swift */; };
+		C2397FA62D455E6E0038EF48 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2397FA52D455E6E0038EF48 /* User.swift */; };
+		C2535FB92D42AFF900CB0635 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FB82D42AFF900CB0635 /* Colors.swift */; };
+		C2535FBB2D42B03200CB0635 /* ButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FBA2D42B03200CB0635 /* ButtonStyles.swift */; };
+		C2535FBD2D42B05900CB0635 /* Inputs.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FBC2D42B05900CB0635 /* Inputs.swift */; };
+		C2535FBF2D42B1E600CB0635 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FBE2D42B1E600CB0635 /* FeedView.swift */; };
+		C2535FC42D42B7CC00CB0635 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FC32D42B7CC00CB0635 /* Post.swift */; };
+		C2535FC82D42B9A600CB0635 /* FeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FC72D42B9A600CB0635 /* FeedViewModel.swift */; };
+		C2535FCB2D42B9DE00CB0635 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FCA2D42B9DE00CB0635 /* ImagePicker.swift */; };
+		C2535FCE2D42BAEB00CB0635 /* AddPostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FCD2D42BAEB00CB0635 /* AddPostView.swift */; };
+		C2535FD02D42BB0500CB0635 /* PostDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2535FCF2D42BB0500CB0635 /* PostDetailView.swift */; };
+		C26592702D493A2400ED9EC8 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = C265926F2D493A2400ED9EC8 /* FirebaseAnalytics */; };
+		C26592722D493A2400ED9EC8 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = C26592712D493A2400ED9EC8 /* FirebaseAnalyticsOnDeviceConversion */; };
+		C26592742D493A2400ED9EC8 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = C26592732D493A2400ED9EC8 /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		C26592762D493A2400ED9EC8 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = C26592752D493A2400ED9EC8 /* FirebaseAppCheck */; };
+		C26592782D493A2400ED9EC8 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = C26592772D493A2400ED9EC8 /* FirebaseAppDistribution-Beta */; };
+		C265927A2D493A2400ED9EC8 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = C26592792D493A2400ED9EC8 /* FirebaseAuth */; };
+		C265927C2D493A2400ED9EC8 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = C265927B2D493A2400ED9EC8 /* FirebaseAuthCombine-Community */; };
+		C265927E2D493A2400ED9EC8 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = C265927D2D493A2400ED9EC8 /* FirebaseCore */; };
+		C26592802D493A2400ED9EC8 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = C265927F2D493A2400ED9EC8 /* FirebaseCrashlytics */; };
+		C26592822D493A2400ED9EC8 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = C26592812D493A2400ED9EC8 /* FirebaseDatabase */; };
+		C26592842D493A2400ED9EC8 /* FirebaseDynamicLinks in Frameworks */ = {isa = PBXBuildFile; productRef = C26592832D493A2400ED9EC8 /* FirebaseDynamicLinks */; };
+		C26592862D493A2400ED9EC8 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = C26592852D493A2400ED9EC8 /* FirebaseFirestore */; };
+		C26592882D493A2400ED9EC8 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = C26592872D493A2400ED9EC8 /* FirebaseFirestoreCombine-Community */; };
+		C265928A2D493A2400ED9EC8 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = C26592892D493A2400ED9EC8 /* FirebaseFunctions */; };
+		C265928C2D493A2400ED9EC8 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = C265928B2D493A2400ED9EC8 /* FirebaseFunctionsCombine-Community */; };
+		C265928E2D493A2400ED9EC8 /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = C265928D2D493A2400ED9EC8 /* FirebaseInAppMessaging-Beta */; };
+		C26592902D493A2400ED9EC8 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = C265928F2D493A2400ED9EC8 /* FirebaseInstallations */; };
+		C26592922D493A2400ED9EC8 /* FirebaseMLModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = C26592912D493A2400ED9EC8 /* FirebaseMLModelDownloader */; };
+		C26592942D493A2400ED9EC8 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = C26592932D493A2400ED9EC8 /* FirebaseMessaging */; };
+		C26592962D493A2400ED9EC8 /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = C26592952D493A2400ED9EC8 /* FirebasePerformance */; };
+		C26592982D493A2400ED9EC8 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = C26592972D493A2400ED9EC8 /* FirebaseRemoteConfig */; };
+		C265929A2D493A2400ED9EC8 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = C26592992D493A2400ED9EC8 /* FirebaseStorage */; };
+		C265929C2D493A2400ED9EC8 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = C265929B2D493A2400ED9EC8 /* FirebaseStorageCombine-Community */; };
+		C265929E2D493A2400ED9EC8 /* FirebaseVertexAI in Frameworks */ = {isa = PBXBuildFile; productRef = C265929D2D493A2400ED9EC8 /* FirebaseVertexAI */; };
+		C26592A02D493BB200ED9EC8 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265929F2D493BB200ED9EC8 /* ProfileViewModel.swift */; };
+		C277BCFB2D44182000D47D72 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C277BCFA2D44182000D47D72 /* MainTabView.swift */; };
+		C277BCFD2D441ADB00D47D72 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C277BCFC2D441ADB00D47D72 /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		543BA7C52CF5F8E100FA4520 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 543BA7AB2CF5F8E000FA4520 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 543BA7C22CF5F8E100FA4520;
+			remoteInfo = "TreasureHunt Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		543BA7D62CF5F8E200FA4520 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				543BA7C42CF5F8E100FA4520 /* TreasureHunt Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		543849A62D4557F20031675B /* Custom3DAnnotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Custom3DAnnotation.swift; sourceTree = "<group>"; };
+		543BA7B32CF5F8E000FA4520 /* TreasureHunt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TreasureHunt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		543BA7B62CF5F8E000FA4520 /* TreasureHuntApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasureHuntApp.swift; sourceTree = "<group>"; };
+		543BA7B82CF5F8E000FA4520 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		543BA7BA2CF5F8E100FA4520 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		543BA7BD2CF5F8E100FA4520 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		543BA7C32CF5F8E100FA4520 /* TreasureHunt Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TreasureHunt Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		543BA7C82CF5F8E100FA4520 /* TreasureHuntApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasureHuntApp.swift; sourceTree = "<group>"; };
+		543BA7CA2CF5F8E100FA4520 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		543BA7CC2CF5F8E200FA4520 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		543BA7CF2CF5F8E200FA4520 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		545803392D49447700694050 /* ARModelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARModelView.swift; sourceTree = "<group>"; };
+		546945C82D457897003B67F0 /* Treasure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Treasure.swift; sourceTree = "<group>"; };
+		546945CA2D4578C9003B67F0 /* AdminPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPanelView.swift; sourceTree = "<group>"; };
+		546945CC2D4578DE003B67F0 /* LocationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationPickerView.swift; sourceTree = "<group>"; };
+		5489B5802D440D70008E5F21 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5489B5812D440DC9008E5F21 /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
+		5489B5832D440E56008E5F21 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		5489B5852D44200B008E5F21 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		5489B5882D442934008E5F21 /* FirebaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseManager.swift; sourceTree = "<group>"; };
+		548A85402D467656000C5680 /* TreasureAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasureAnnotationView.swift; sourceTree = "<group>"; };
+		916FFFFD2D48049E008B18F0 /* StatisticViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticViewModel.swift; sourceTree = "<group>"; };
+		916FFFFF2D4804C6008B18F0 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		917051422D4A3B1800DA4087 /* UserWatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserWatchViewModel.swift; sourceTree = "<group>"; };
+		917051442D4A3B3700DA4087 /* RewardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardsView.swift; sourceTree = "<group>"; };
+		917051462D4A3B5000DA4087 /* ItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsView.swift; sourceTree = "<group>"; };
+		917051482D4A3B5E00DA4087 /* WatchMainScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMainScreen.swift; sourceTree = "<group>"; };
+		9170514B2D4A3B9000DA4087 /* PhoneConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneConnector.swift; sourceTree = "<group>"; };
+		9170514E2D4A3BB200DA4087 /* CoreDataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataController.swift; sourceTree = "<group>"; };
+		917051512D4A3BC900DA4087 /* UserDatabase.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = UserDatabase.xcdatamodel; sourceTree = "<group>"; };
+		917051552D4A3D9700DA4087 /* WatchConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnector.swift; sourceTree = "<group>"; };
+		917751DD2D456D0A00D6E376 /* TreasuresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasuresView.swift; sourceTree = "<group>"; };
+		917751DF2D456D2B00D6E376 /* TreasureDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasureDetailView.swift; sourceTree = "<group>"; };
+		917751E42D457C8200D6E376 /* TreasuresViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreasuresViewModel.swift; sourceTree = "<group>"; };
+		91D692432D43EF720081CE22 /* TreasureHunt.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TreasureHunt.entitlements; sourceTree = "<group>"; };
+		91D692442D43F0E70081CE22 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		91D692482D4428730081CE22 /* TaskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewModel.swift; sourceTree = "<group>"; };
+		91E2D65D2D46A99200918FB6 /* Reward.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reward.swift; sourceTree = "<group>"; };
+		91E2D65F2D46A9A800918FB6 /* RewardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardView.swift; sourceTree = "<group>"; };
+		91E2D6612D46A9B500918FB6 /* RewardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardDetailView.swift; sourceTree = "<group>"; };
+		91E2D6632D46AA0F00918FB6 /* RewardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RewardViewModel.swift; path = ../Views/Reward/RewardViewModel.swift; sourceTree = "<group>"; };
+		91E2D66B2D46BDBB00918FB6 /* MessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageView.swift; sourceTree = "<group>"; };
+		91EA07E12D47D66000033A37 /* UsersList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersList.swift; sourceTree = "<group>"; };
+		C20E2F362CF6078D00A1AF3E /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		C20E2F6F2CF6099100A1AF3E /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		C20E2F712CF609A700A1AF3E /* IntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroView.swift; sourceTree = "<group>"; };
+		C20E2F732CF609CC00A1AF3E /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		C20E2F752CF60F3000A1AF3E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C2397FA32D455E600038EF48 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		C2397FA52D455E6E0038EF48 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		C2535FB82D42AFF900CB0635 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		C2535FBA2D42B03200CB0635 /* ButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonStyles.swift; sourceTree = "<group>"; };
+		C2535FBC2D42B05900CB0635 /* Inputs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inputs.swift; sourceTree = "<group>"; };
+		C2535FBE2D42B1E600CB0635 /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		C2535FC32D42B7CC00CB0635 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		C2535FC72D42B9A600CB0635 /* FeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewModel.swift; sourceTree = "<group>"; };
+		C2535FCA2D42B9DE00CB0635 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		C2535FCD2D42BAEB00CB0635 /* AddPostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPostView.swift; sourceTree = "<group>"; };
+		C2535FCF2D42BB0500CB0635 /* PostDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailView.swift; sourceTree = "<group>"; };
+		C265929F2D493BB200ED9EC8 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		C277BCFA2D44182000D47D72 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		C277BCFC2D441ADB00D47D72 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		543BA7B02CF5F8E000FA4520 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C26592882D493A2400ED9EC8 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				C265929E2D493A2400ED9EC8 /* FirebaseVertexAI in Frameworks */,
+				C265928A2D493A2400ED9EC8 /* FirebaseFunctions in Frameworks */,
+				C26592962D493A2400ED9EC8 /* FirebasePerformance in Frameworks */,
+				C265929C2D493A2400ED9EC8 /* FirebaseStorageCombine-Community in Frameworks */,
+				C26592982D493A2400ED9EC8 /* FirebaseRemoteConfig in Frameworks */,
+				C26592822D493A2400ED9EC8 /* FirebaseDatabase in Frameworks */,
+				C26592842D493A2400ED9EC8 /* FirebaseDynamicLinks in Frameworks */,
+				C26592762D493A2400ED9EC8 /* FirebaseAppCheck in Frameworks */,
+				C265927A2D493A2400ED9EC8 /* FirebaseAuth in Frameworks */,
+				C26592702D493A2400ED9EC8 /* FirebaseAnalytics in Frameworks */,
+				C26592862D493A2400ED9EC8 /* FirebaseFirestore in Frameworks */,
+				C26592942D493A2400ED9EC8 /* FirebaseMessaging in Frameworks */,
+				C26592902D493A2400ED9EC8 /* FirebaseInstallations in Frameworks */,
+				C265928C2D493A2400ED9EC8 /* FirebaseFunctionsCombine-Community in Frameworks */,
+				C26592782D493A2400ED9EC8 /* FirebaseAppDistribution-Beta in Frameworks */,
+				C26592742D493A2400ED9EC8 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+				C265928E2D493A2400ED9EC8 /* FirebaseInAppMessaging-Beta in Frameworks */,
+				C265927C2D493A2400ED9EC8 /* FirebaseAuthCombine-Community in Frameworks */,
+				C26592802D493A2400ED9EC8 /* FirebaseCrashlytics in Frameworks */,
+				C26592922D493A2400ED9EC8 /* FirebaseMLModelDownloader in Frameworks */,
+				C265929A2D493A2400ED9EC8 /* FirebaseStorage in Frameworks */,
+				C265927E2D493A2400ED9EC8 /* FirebaseCore in Frameworks */,
+				C26592722D493A2400ED9EC8 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		543BA7C02CF5F8E100FA4520 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		543BA7AA2CF5F8E000FA4520 = {
+			isa = PBXGroup;
+			children = (
+				543BA7B52CF5F8E000FA4520 /* TreasureHunt */,
+				543BA7C72CF5F8E100FA4520 /* TreasureHunt Watch App */,
+				543BA7B42CF5F8E000FA4520 /* Products */,
+				C20E2F392CF607F400A1AF3E /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		543BA7B42CF5F8E000FA4520 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				543BA7B32CF5F8E000FA4520 /* TreasureHunt.app */,
+				543BA7C32CF5F8E100FA4520 /* TreasureHunt Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		543BA7B52CF5F8E000FA4520 /* TreasureHunt */ = {
+			isa = PBXGroup;
+			children = (
+				5489B5872D442921008E5F21 /* Firestore */,
+				5489B5802D440D70008E5F21 /* Info.plist */,
+				91D692432D43EF720081CE22 /* TreasureHunt.entitlements */,
+				917051542D4A3D8000DA4087 /* connector */,
+				C2535FC02D42B74700CB0635 /* Model */,
+				C2535FB72D42AFF000CB0635 /* Styles */,
+				C20E2F6E2CF6098400A1AF3E /* Views */,
+				C20E2F6B2CF6095B00A1AF3E /* ViewModels */,
+				C20E2F362CF6078D00A1AF3E /* GoogleService-Info.plist */,
+				543BA7B62CF5F8E000FA4520 /* TreasureHuntApp.swift */,
+				543BA7B82CF5F8E000FA4520 /* ContentView.swift */,
+				543BA7BA2CF5F8E100FA4520 /* Assets.xcassets */,
+				543BA7BC2CF5F8E100FA4520 /* Preview Content */,
+			);
+			path = TreasureHunt;
+			sourceTree = "<group>";
+		};
+		543BA7BC2CF5F8E100FA4520 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				543BA7BD2CF5F8E100FA4520 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		543BA7C72CF5F8E100FA4520 /* TreasureHunt Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				917051532D4A3D6100DA4087 /* ViewModel */,
+				9170514D2D4A3BA500DA4087 /* Model */,
+				9170514A2D4A3B8300DA4087 /* connector */,
+				543BA7C82CF5F8E100FA4520 /* TreasureHuntApp.swift */,
+				543BA7CA2CF5F8E100FA4520 /* ContentView.swift */,
+				917051442D4A3B3700DA4087 /* RewardsView.swift */,
+				917051462D4A3B5000DA4087 /* ItemsView.swift */,
+				917051482D4A3B5E00DA4087 /* WatchMainScreen.swift */,
+				543BA7CC2CF5F8E200FA4520 /* Assets.xcassets */,
+				543BA7CE2CF5F8E200FA4520 /* Preview Content */,
+			);
+			path = "TreasureHunt Watch App";
+			sourceTree = "<group>";
+		};
+		543BA7CE2CF5F8E200FA4520 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				543BA7CF2CF5F8E200FA4520 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5489B5872D442921008E5F21 /* Firestore */ = {
+			isa = PBXGroup;
+			children = (
+				5489B5882D442934008E5F21 /* FirebaseManager.swift */,
+			);
+			path = Firestore;
+			sourceTree = "<group>";
+		};
+		9170514A2D4A3B8300DA4087 /* connector */ = {
+			isa = PBXGroup;
+			children = (
+				9170514B2D4A3B9000DA4087 /* PhoneConnector.swift */,
+			);
+			path = connector;
+			sourceTree = "<group>";
+		};
+		9170514D2D4A3BA500DA4087 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				9170514E2D4A3BB200DA4087 /* CoreDataController.swift */,
+				917051502D4A3BC900DA4087 /* UserDatabase.xcdatamodeld */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		917051532D4A3D6100DA4087 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				917051422D4A3B1800DA4087 /* UserWatchViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		917051542D4A3D8000DA4087 /* connector */ = {
+			isa = PBXGroup;
+			children = (
+				917051552D4A3D9700DA4087 /* WatchConnector.swift */,
+			);
+			path = connector;
+			sourceTree = "<group>";
+		};
+		C209ED502D469D1600EE13AC /* Reward */ = {
+			isa = PBXGroup;
+			children = (
+				91E2D65F2D46A9A800918FB6 /* RewardView.swift */,
+				91E2D6612D46A9B500918FB6 /* RewardDetailView.swift */,
+			);
+			path = Reward;
+			sourceTree = "<group>";
+		};
+		C20E2F392CF607F400A1AF3E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C20E2F6B2CF6095B00A1AF3E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				91E2D6632D46AA0F00918FB6 /* RewardViewModel.swift */,
+				C2535FC72D42B9A600CB0635 /* FeedViewModel.swift */,
+				91D692442D43F0E70081CE22 /* HomeViewModel.swift */,
+				916FFFFD2D48049E008B18F0 /* StatisticViewModel.swift */,
+				5489B5812D440DC9008E5F21 /* MapViewModel.swift */,
+				5489B5852D44200B008E5F21 /* AuthViewModel.swift */,
+				91D692482D4428730081CE22 /* TaskViewModel.swift */,
+				917751E42D457C8200D6E376 /* TreasuresViewModel.swift */,
+				C265929F2D493BB200ED9EC8 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C20E2F6E2CF6098400A1AF3E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C209ED502D469D1600EE13AC /* Reward */,
+				C2535FCC2D42BAD300CB0635 /* Feed */,
+				C20E2F6F2CF6099100A1AF3E /* LoginView.swift */,
+				C20E2F712CF609A700A1AF3E /* IntroView.swift */,
+				546945CC2D4578DE003B67F0 /* LocationPickerView.swift */,
+				545803392D49447700694050 /* ARModelView.swift */,
+				C20E2F732CF609CC00A1AF3E /* RegisterView.swift */,
+				C20E2F752CF60F3000A1AF3E /* HomeView.swift */,
+				5489B5832D440E56008E5F21 /* MapView.swift */,
+				C277BCFA2D44182000D47D72 /* MainTabView.swift */,
+				C277BCFC2D441ADB00D47D72 /* ProfileView.swift */,
+				917751DD2D456D0A00D6E376 /* TreasuresView.swift */,
+				917751DF2D456D2B00D6E376 /* TreasureDetailView.swift */,
+				916FFFFF2D4804C6008B18F0 /* StatisticsView.swift */,
+				546945CA2D4578C9003B67F0 /* AdminPanelView.swift */,
+				91E2D66B2D46BDBB00918FB6 /* MessageView.swift */,
+				91EA07E12D47D66000033A37 /* UsersList.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C2535FB72D42AFF000CB0635 /* Styles */ = {
+			isa = PBXGroup;
+			children = (
+				C2535FB82D42AFF900CB0635 /* Colors.swift */,
+				C2535FBA2D42B03200CB0635 /* ButtonStyles.swift */,
+				543849A62D4557F20031675B /* Custom3DAnnotation.swift */,
+				C2535FBC2D42B05900CB0635 /* Inputs.swift */,
+				C2535FCA2D42B9DE00CB0635 /* ImagePicker.swift */,
+				548A85402D467656000C5680 /* TreasureAnnotationView.swift */,
+			);
+			path = Styles;
+			sourceTree = "<group>";
+		};
+		C2535FC02D42B74700CB0635 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				C2535FC32D42B7CC00CB0635 /* Post.swift */,
+				C2397FA32D455E600038EF48 /* Task.swift */,
+				C2397FA52D455E6E0038EF48 /* User.swift */,
+				546945C82D457897003B67F0 /* Treasure.swift */,
+				91E2D65D2D46A99200918FB6 /* Reward.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		C2535FCC2D42BAD300CB0635 /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				C2535FBE2D42B1E600CB0635 /* FeedView.swift */,
+				C2535FCD2D42BAEB00CB0635 /* AddPostView.swift */,
+				C2535FCF2D42BB0500CB0635 /* PostDetailView.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		543BA7B22CF5F8E000FA4520 /* TreasureHunt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 543BA7D72CF5F8E200FA4520 /* Build configuration list for PBXNativeTarget "TreasureHunt" */;
+			buildPhases = (
+				543BA7AF2CF5F8E000FA4520 /* Sources */,
+				543BA7B02CF5F8E000FA4520 /* Frameworks */,
+				543BA7B12CF5F8E000FA4520 /* Resources */,
+				543BA7D62CF5F8E200FA4520 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				543BA7C62CF5F8E100FA4520 /* PBXTargetDependency */,
+			);
+			name = TreasureHunt;
+			packageProductDependencies = (
+				C265926F2D493A2400ED9EC8 /* FirebaseAnalytics */,
+				C26592712D493A2400ED9EC8 /* FirebaseAnalyticsOnDeviceConversion */,
+				C26592732D493A2400ED9EC8 /* FirebaseAnalyticsWithoutAdIdSupport */,
+				C26592752D493A2400ED9EC8 /* FirebaseAppCheck */,
+				C26592772D493A2400ED9EC8 /* FirebaseAppDistribution-Beta */,
+				C26592792D493A2400ED9EC8 /* FirebaseAuth */,
+				C265927B2D493A2400ED9EC8 /* FirebaseAuthCombine-Community */,
+				C265927D2D493A2400ED9EC8 /* FirebaseCore */,
+				C265927F2D493A2400ED9EC8 /* FirebaseCrashlytics */,
+				C26592812D493A2400ED9EC8 /* FirebaseDatabase */,
+				C26592832D493A2400ED9EC8 /* FirebaseDynamicLinks */,
+				C26592852D493A2400ED9EC8 /* FirebaseFirestore */,
+				C26592872D493A2400ED9EC8 /* FirebaseFirestoreCombine-Community */,
+				C26592892D493A2400ED9EC8 /* FirebaseFunctions */,
+				C265928B2D493A2400ED9EC8 /* FirebaseFunctionsCombine-Community */,
+				C265928D2D493A2400ED9EC8 /* FirebaseInAppMessaging-Beta */,
+				C265928F2D493A2400ED9EC8 /* FirebaseInstallations */,
+				C26592912D493A2400ED9EC8 /* FirebaseMLModelDownloader */,
+				C26592932D493A2400ED9EC8 /* FirebaseMessaging */,
+				C26592952D493A2400ED9EC8 /* FirebasePerformance */,
+				C26592972D493A2400ED9EC8 /* FirebaseRemoteConfig */,
+				C26592992D493A2400ED9EC8 /* FirebaseStorage */,
+				C265929B2D493A2400ED9EC8 /* FirebaseStorageCombine-Community */,
+				C265929D2D493A2400ED9EC8 /* FirebaseVertexAI */,
+			);
+			productName = TreasureHunt;
+			productReference = 543BA7B32CF5F8E000FA4520 /* TreasureHunt.app */;
+			productType = "com.apple.product-type.application";
+		};
+		543BA7C22CF5F8E100FA4520 /* TreasureHunt Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 543BA7D32CF5F8E200FA4520 /* Build configuration list for PBXNativeTarget "TreasureHunt Watch App" */;
+			buildPhases = (
+				543BA7BF2CF5F8E100FA4520 /* Sources */,
+				543BA7C02CF5F8E100FA4520 /* Frameworks */,
+				543BA7C12CF5F8E100FA4520 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TreasureHunt Watch App";
+			productName = "TreasureHunt Watch App";
+			productReference = 543BA7C32CF5F8E100FA4520 /* TreasureHunt Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		543BA7AB2CF5F8E000FA4520 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					543BA7B22CF5F8E000FA4520 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					543BA7C22CF5F8E100FA4520 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 543BA7AE2CF5F8E000FA4520 /* Build configuration list for PBXProject "TreasureHunt" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 543BA7AA2CF5F8E000FA4520;
+			packageReferences = (
+				C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 543BA7B42CF5F8E000FA4520 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				543BA7B22CF5F8E000FA4520 /* TreasureHunt */,
+				543BA7C22CF5F8E100FA4520 /* TreasureHunt Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		543BA7B12CF5F8E000FA4520 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C209ED452D46963700EE13AC /* (null) in Resources */,
+				C209ED432D46962F00EE13AC /* (null) in Resources */,
+				C209ED412D46962100EE13AC /* (null) in Resources */,
+				543BA7BE2CF5F8E100FA4520 /* Preview Assets.xcassets in Resources */,
+				C209ED492D46964800EE13AC /* (null) in Resources */,
+				543BA7BB2CF5F8E100FA4520 /* Assets.xcassets in Resources */,
+				C209ED472D46963F00EE13AC /* (null) in Resources */,
+				C20E2F372CF6078D00A1AF3E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		543BA7C12CF5F8E100FA4520 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				543BA7D02CF5F8E200FA4520 /* Preview Assets.xcassets in Resources */,
+				543BA7CD2CF5F8E200FA4520 /* Assets.xcassets in Resources */,
+				C20E2F6A2CF608FD00A1AF3E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		543BA7AF2CF5F8E000FA4520 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2397FA62D455E6E0038EF48 /* User.swift in Sources */,
+				917051562D4A3D9700DA4087 /* WatchConnector.swift in Sources */,
+				543849A72D4557F20031675B /* Custom3DAnnotation.swift in Sources */,
+				C20E2F722CF609A700A1AF3E /* IntroView.swift in Sources */,
+				5458033A2D49447700694050 /* ARModelView.swift in Sources */,
+				91D692452D43F0E70081CE22 /* HomeViewModel.swift in Sources */,
+				91E2D6622D46A9B500918FB6 /* RewardDetailView.swift in Sources */,
+				C2535FB92D42AFF900CB0635 /* Colors.swift in Sources */,
+				C20E2F762CF60F3000A1AF3E /* HomeView.swift in Sources */,
+				5489B5892D442934008E5F21 /* FirebaseManager.swift in Sources */,
+				C2535FD02D42BB0500CB0635 /* PostDetailView.swift in Sources */,
+				C209ED4D2D4696EC00EE13AC /* (null) in Sources */,
+				C2535FCB2D42B9DE00CB0635 /* ImagePicker.swift in Sources */,
+				C2535FCE2D42BAEB00CB0635 /* AddPostView.swift in Sources */,
+				91E2D66C2D46BDBB00918FB6 /* MessageView.swift in Sources */,
+				546945CD2D4578DE003B67F0 /* LocationPickerView.swift in Sources */,
+				C2535FC42D42B7CC00CB0635 /* Post.swift in Sources */,
+				91EA07E22D47D66000033A37 /* UsersList.swift in Sources */,
+				91E2D6642D46AA0F00918FB6 /* RewardViewModel.swift in Sources */,
+				C209ED4B2D46969700EE13AC /* (null) in Sources */,
+				543BA7B92CF5F8E000FA4520 /* ContentView.swift in Sources */,
+				C2535FBD2D42B05900CB0635 /* Inputs.swift in Sources */,
+				C2397FA42D455E600038EF48 /* Task.swift in Sources */,
+				5489B5822D440DC9008E5F21 /* MapViewModel.swift in Sources */,
+				91D692492D4428730081CE22 /* TaskViewModel.swift in Sources */,
+				916FFFFE2D4804AC008B18F0 /* StatisticViewModel.swift in Sources */,
+				916F00002D4804D8008B18F0 /* StatisticsView.swift in Sources */,
+				917751E02D456D2B00D6E376 /* TreasureDetailView.swift in Sources */,
+				546945CB2D4578C9003B67F0 /* AdminPanelView.swift in Sources */,
+				C2535FBB2D42B03200CB0635 /* ButtonStyles.swift in Sources */,
+				C277BCFB2D44182000D47D72 /* MainTabView.swift in Sources */,
+				917751DE2D456D0A00D6E376 /* TreasuresView.swift in Sources */,
+				C2535FBF2D42B1E600CB0635 /* FeedView.swift in Sources */,
+				91E2D6602D46A9A800918FB6 /* RewardView.swift in Sources */,
+				543BA7B72CF5F8E000FA4520 /* TreasureHuntApp.swift in Sources */,
+				C20E2F742CF609CC00A1AF3E /* RegisterView.swift in Sources */,
+				5489B5842D440E56008E5F21 /* MapView.swift in Sources */,
+				C209ED522D469D2800EE13AC /* (null) in Sources */,
+				548A85412D467656000C5680 /* TreasureAnnotationView.swift in Sources */,
+				546945C92D457897003B67F0 /* Treasure.swift in Sources */,
+				C26592A02D493BB200ED9EC8 /* ProfileViewModel.swift in Sources */,
+				5489B5862D44200B008E5F21 /* AuthViewModel.swift in Sources */,
+				91E2D65E2D46A99200918FB6 /* Reward.swift in Sources */,
+				C209ED4F2D46972C00EE13AC /* (null) in Sources */,
+				C277BCFD2D441ADB00D47D72 /* ProfileView.swift in Sources */,
+				917751E52D457C8200D6E376 /* TreasuresViewModel.swift in Sources */,
+				C20E2F702CF6099100A1AF3E /* LoginView.swift in Sources */,
+				C2535FC82D42B9A600CB0635 /* FeedViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		543BA7BF2CF5F8E100FA4520 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				543BA7CB2CF5F8E100FA4520 /* ContentView.swift in Sources */,
+				917051432D4A3B1800DA4087 /* UserWatchViewModel.swift in Sources */,
+				9170514F2D4A3BB200DA4087 /* CoreDataController.swift in Sources */,
+				9170514C2D4A3B9000DA4087 /* PhoneConnector.swift in Sources */,
+				917051582D4A3DCA00DA4087 /* Reward.swift in Sources */,
+				917051492D4A3B5E00DA4087 /* WatchMainScreen.swift in Sources */,
+				917051472D4A3B5000DA4087 /* ItemsView.swift in Sources */,
+				917051572D4A3DC800DA4087 /* Treasure.swift in Sources */,
+				9170515A2D4A3E2300DA4087 /* Colors.swift in Sources */,
+				917051592D4A3DCD00DA4087 /* User.swift in Sources */,
+				917051522D4A3BC900DA4087 /* UserDatabase.xcdatamodeld in Sources */,
+				543BA7C92CF5F8E100FA4520 /* TreasureHuntApp.swift in Sources */,
+				917051452D4A3B3700DA4087 /* RewardsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		543BA7C62CF5F8E100FA4520 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 543BA7C22CF5F8E100FA4520 /* TreasureHunt Watch App */;
+			targetProxy = 543BA7C52CF5F8E100FA4520 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		543BA7D12CF5F8E200FA4520 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		543BA7D22CF5F8E200FA4520 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		543BA7D42CF5F8E200FA4520 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TreasureHunt Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = BCRW5HXVAQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TreasureHunt;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = cz.mendelu.TreasureHunt;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.TreasureHunt.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Debug;
+		};
+		543BA7D52CF5F8E200FA4520 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TreasureHunt Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = BCRW5HXVAQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TreasureHunt;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = cz.mendelu.TreasureHunt;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.TreasureHunt.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.5;
+			};
+			name = Release;
+		};
+		543BA7D82CF5F8E200FA4520 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TreasureHunt/TreasureHunt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TreasureHunt/Preview Content\"";
+				DEVELOPMENT_TEAM = BCRW5HXVAQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TreasureHunt/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TreasureHunt;
+				INFOPLIST_KEY_NSCameraUsageDescription = "";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We need access to your health informations";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "I need to move your map.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.TreasureHunt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		543BA7D92CF5F8E200FA4520 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TreasureHunt/TreasureHunt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TreasureHunt/Preview Content\"";
+				DEVELOPMENT_TEAM = BCRW5HXVAQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TreasureHunt/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TreasureHunt;
+				INFOPLIST_KEY_NSCameraUsageDescription = "";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We need access to your health informations";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "I need to move your map.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.TreasureHunt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		543BA7AE2CF5F8E000FA4520 /* Build configuration list for PBXProject "TreasureHunt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				543BA7D12CF5F8E200FA4520 /* Debug */,
+				543BA7D22CF5F8E200FA4520 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		543BA7D32CF5F8E200FA4520 /* Build configuration list for PBXNativeTarget "TreasureHunt Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				543BA7D42CF5F8E200FA4520 /* Debug */,
+				543BA7D52CF5F8E200FA4520 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		543BA7D72CF5F8E200FA4520 /* Build configuration list for PBXNativeTarget "TreasureHunt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				543BA7D82CF5F8E200FA4520 /* Debug */,
+				543BA7D92CF5F8E200FA4520 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C265926F2D493A2400ED9EC8 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		C26592712D493A2400ED9EC8 /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		C26592732D493A2400ED9EC8 /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		C26592752D493A2400ED9EC8 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		C26592772D493A2400ED9EC8 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		C26592792D493A2400ED9EC8 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		C265927B2D493A2400ED9EC8 /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		C265927D2D493A2400ED9EC8 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		C265927F2D493A2400ED9EC8 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		C26592812D493A2400ED9EC8 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		C26592832D493A2400ED9EC8 /* FirebaseDynamicLinks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDynamicLinks;
+		};
+		C26592852D493A2400ED9EC8 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		C26592872D493A2400ED9EC8 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		C26592892D493A2400ED9EC8 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		C265928B2D493A2400ED9EC8 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		C265928D2D493A2400ED9EC8 /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		C265928F2D493A2400ED9EC8 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		C26592912D493A2400ED9EC8 /* FirebaseMLModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMLModelDownloader;
+		};
+		C26592932D493A2400ED9EC8 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		C26592952D493A2400ED9EC8 /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		C26592972D493A2400ED9EC8 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		C26592992D493A2400ED9EC8 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		C265929B2D493A2400ED9EC8 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		C265929D2D493A2400ED9EC8 /* FirebaseVertexAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C265926E2D493A2400ED9EC8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseVertexAI;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		917051502D4A3BC900DA4087 /* UserDatabase.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				917051512D4A3BC900DA4087 /* UserDatabase.xcdatamodel */,
+			);
+			currentVersion = 917051512D4A3BC900DA4087 /* UserDatabase.xcdatamodel */;
+			name = UserDatabase.xcdatamodeld;
+			path = "/Users/xcupra/vi2_zs2024_xmichen1/TreasureHunt/TreasureHunt Watch App/Model/UserDatabase.xcdatamodeld";
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 543BA7AB2CF5F8E000FA4520 /* Project object */;
+}

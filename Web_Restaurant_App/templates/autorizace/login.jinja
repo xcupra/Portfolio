@@ -1,0 +1,29 @@
+{% extends "__main.jinja" %}
+{% block content %}
+<main class="login">
+{# Tady muíseme upravit FRONTED #}
+    <header>
+        <h1>Log in</h1>
+
+    </header>
+        <form method="POST">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Heslo:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">přihásit se</button>
+        </form>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <ul class="flashes">
+                {% for message in messages %}
+                    <li>{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endwith %}
+</main>
+{% endblock %}
